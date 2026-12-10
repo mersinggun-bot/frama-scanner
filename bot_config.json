@@ -1,0 +1,15 @@
+{
+  "exchange": "OANDA",
+  "pairs": ["XAUUSD", "EURUSD", "USDJPY"],
+  "active_pairs": ["XAUUSD", "EURUSD", "USDJPY"],
+  "timeframes": ["M5", "M15", "M30", "H1"],
+  "active_timeframes": ["M5", "M30", "H1"],
+  "notify_entry": true,
+  "notify_exit": true,
+  "send_chart_image": true,
+  "lot_size": 0.01,
+  "frama_length": 26,
+  "frama_distance": 1.5,
+  "ema_length": 200,
+  "swing_lookback": 10
+}
