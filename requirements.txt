@@ -1,0 +1,7 @@
+streamlit
+plotly
+pandas
+numpy
+requests
+mplfinance
+git+https://github.com/rongardF/tvdatafeed.git
